@@ -6,7 +6,7 @@ namespace Setono\SyliusAbandonedCartPlugin\Factory;
 
 use Setono\SyliusAbandonedCartPlugin\Model\NotificationInterface;
 use Sylius\Component\Core\Model\OrderInterface;
-use Sylius\Component\Resource\Factory\FactoryInterface;
+use Sylius\Resource\Factory\FactoryInterface;
 
 final readonly class NotificationFactory implements NotificationFactoryInterface
 {
